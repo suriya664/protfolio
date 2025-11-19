@@ -1,0 +1,61 @@
+:root[data-theme="dark"],
+body[data-theme="dark"] {
+  --color-background: #050608;
+  --color-surface: #0f1329;
+  --color-text: rgba(255, 255, 255, 0.93);
+  --color-text-muted: rgba(255, 255, 255, 0.65);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --shadow-soft: 0 20px 40px -32px rgba(0, 0, 0, 0.9);
+}
+
+body[data-theme="dark"] .navbar {
+  background: transparent;
+}
+
+body[data-theme="dark"] .section-title span {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+body[data-theme="dark"] .card-soft,
+body[data-theme="dark"] .service-card,
+body[data-theme="dark"] .blog-card,
+body[data-theme="dark"] .timeline-content,
+body[data-theme="dark"] .contact-card,
+body[data-theme="dark"] .testimonial-card,
+body[data-theme="dark"] .counter-card,
+body[data-theme="dark"] .portfolio-filter,
+body[data-theme="dark"] .portfolio-card {
+  background: rgba(15, 19, 41, 0.95);
+  color: inherit;
+}
+
+body[data-theme="dark"] .portfolio-item .item-overlay {
+  background: linear-gradient(180deg, rgba(15, 18, 62, 0.05), rgba(0, 0, 0, 0.85));
+}
+
+body[data-theme="dark"] .footer {
+  background: #03030d;
+}
+
+body[data-theme="dark"] .portfolio-card__tags span {
+  background: rgba(108, 99, 255, 0.25);
+  color: #fff;
+}
+
+body[data-theme="dark"] .portfolio-card__body {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body[data-theme="dark"] .portfolio-card__info p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+body[data-theme="dark"] .text-muted {
+  color: rgba(255, 255, 255, 0.68) !important;
+}
+
+body[data-theme="dark"] .hero .hero-meta {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+

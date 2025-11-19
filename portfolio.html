@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Alex Morgan</title>
+  <meta name="description" content="Filterable portfolio gallery highlighting Alex Morgan's selected projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-8VFvE0PkkpFmSPrbr30YIOCwVDDDeWGPA7eGRIDcN+xr3aMcMBXNlu1qNbfXDnpa9eKJeNEqXWiwxupCSvJ0VQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.2.0/dist/css/glightbox.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style-dark.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/portfolio-filters.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body data-theme="light">
+  <header class="fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Alex<span class="text-primary">Morgan</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPortfolio" aria-controls="navbarPortfolio" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarPortfolio">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+              <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+                <li><a class="dropdown-item" href="index.html">Hero Intro</a></li>
+                <li><a class="dropdown-item" href="index-2.html">Video Background</a></li>
+                <li><a class="dropdown-item" href="index-3.html">Minimal Split</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero gradient-background">
+      <div class="container">
+        <div class="text-center reveal-on-scroll">
+          <p class="hero-meta text-uppercase">Portfolio</p>
+          <h1>Building purposeful experiences across industries.</h1>
+          <p class="lead text-muted">
+            Every project blends insight-driven strategy with polished execution. Filter by discipline to find relevant case studies.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal-on-scroll">
+      <div class="container">
+        <div class="portfolio-toolbar mb-4">
+          <div class="portfolio-filter">
+            <button class="active" data-filter="*">All</button>
+            <button data-filter=".product">Product</button>
+            <button data-filter=".ui">UI/UX</button>
+            <button data-filter=".research">Research</button>
+            <button data-filter=".branding">Branding</button>
+          </div>
+        </div>
+        <div class="portfolio-grid row g-4">
+          <div class="col-md-6 col-xl-4 portfolio-item ui" data-category="ui">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://images.pexels.com/photos/572056/pexels-photo-572056.jpeg"
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://images.pexels.com/photos/572056/pexels-photo-572056.jpeg"
+                  alt="Data analytics dashboard on multiple monitors"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>InsightFlow</h5>
+                  <span>Analytics operating system</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>InsightFlow Analytics</h5>
+                  <p>Data visualization platform fueling ops teams with real-time insights.</p>
+                  <div class="portfolio-card__tags">
+                    <span>Product</span>
+                    <span>UX</span>
+                    <span>Systems</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 portfolio-item product" data-category="product">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://media.istockphoto.com/id/2179999744/photo/phone-banking-night-bar.jpg?b=1&s=612x612&w=0&k=20&c=iXyOB4AEyY7EDA6H6NrS80OMNywM8duL0wcjmw9A8Sk="
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://media.istockphoto.com/id/2179999744/photo/phone-banking-night-bar.jpg?b=1&s=612x612&w=0&k=20&c=iXyOB4AEyY7EDA6H6NrS80OMNywM8duL0wcjmw9A8Sk="
+                  alt="Fintech mobile dashboard on a smartphone"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>NovaBank</h5>
+                  <span>Fintech mobile redesign</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>NovaBank Mobile</h5>
+                  <p>Human-centred banking app redesign improving activation by 32%.</p>
+                  <div class="portfolio-card__tags">
+                    <span>Product</span>
+                    <span>Motion</span>
+                    <span>Accessibility</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 portfolio-item research" data-category="research">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://media.istockphoto.com/id/1466901193/photo/biometric-security-scan.jpg?b=1&s=612x612&w=0&k=20&c=jOyjFwtfWUjXMtJnc7m3VIrpyu6XNibgzz4DYho2U2s="
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://media.istockphoto.com/id/1466901193/photo/biometric-security-scan.jpg?b=1&s=612x612&w=0&k=20&c=jOyjFwtfWUjXMtJnc7m3VIrpyu6XNibgzz4DYho2U2s="
+                  alt="Healthcare team discussing patient research findings"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>CareSense</h5>
+                  <span>Global research & service design</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>CareSense</h5>
+                  <p>Service design for global care teams aligning research and delivery.</p>
+                  <div class="portfolio-card__tags">
+                    <span>Research</span>
+                    <span>Service blueprint</span>
+                    <span>Workshop</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 portfolio-item branding" data-category="branding">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://images.pexels.com/photos/34751814/pexels-photo-34751814.jpeg"
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://images.pexels.com/photos/34751814/pexels-photo-34751814.jpeg"
+                  alt="Comprehensive branding collateral laid out on a table"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>Revamp Studio</h5>
+                  <span>Brand identity & guidelines</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>Revamp Studio</h5>
+                  <p>Brand identity overhaul with multi-channel campaign toolkit.</p>
+                  <div class="portfolio-card__tags">
+                    <span>Branding</span>
+                    <span>Web design</span>
+                    <span>Campaign</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 portfolio-item ui" data-category="ui">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://images.pexels.com/photos/7108346/pexels-photo-7108346.jpeg"
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://images.pexels.com/photos/7108346/pexels-photo-7108346.jpeg"
+                  alt="UX designer prototyping a patient health platform"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>Pulse Health</h5>
+                  <span>Patient experience platform</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>Pulse Health</h5>
+                  <p>Patient experience platform balancing accessibility with measurable outcomes.</p>
+                  <div class="portfolio-card__tags">
+                    <span>UX</span>
+                    <span>Research</span>
+                    <span>Accessibility</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 portfolio-item product" data-category="product">
+            <div class="portfolio-card">
+              <a
+                class="portfolio-card__media"
+                href="https://images.pexels.com/photos/8438864/pexels-photo-8438864.jpeg"
+                target="_blank"
+                rel="noopener"
+                data-gallery="portfolio"
+              >
+                <img
+                  src="https://images.pexels.com/photos/8438864/pexels-photo-8438864.jpeg"
+                  alt="Automation dashboard displayed on a laptop"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
+                >
+                <div class="item-overlay">
+                  <h5>AutomateX</h5>
+                  <span>No-code automation builder</span>
+                </div>
+              </a>
+              <div class="portfolio-card__body">
+                <div class="portfolio-card__info">
+                  <h5>AutomateX</h5>
+                  <p>No-code automation workspace enabling teams to ship faster.</p>
+                  <div class="portfolio-card__tags">
+                    <span>Product</span>
+                    <span>Strategy</span>
+                    <span>Automation</span>
+                  </div>
+                </div>
+                <a class="btn btn-sm btn-outline-primary" href="project-details.html">View</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <a class="footer-brand" href="index.html">Alex<span class="text-primary">Morgan</span></a>
+          <p class="footer-text">Product designer & frontend engineer shaping inclusive experiences and scalable systems for high-growth teams.</p>
+          <div class="footer-social">
+            <a href="https://dribbble.com" target="_blank" rel="noopener" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Explore</h6>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6>Services</h6>
+          <ul>
+            <li><a href="services.html">Product strategy</a></li>
+            <li><a href="services.html">UX/UI design</a></li>
+            <li><a href="services.html">Frontend engineering</a></li>
+            <li><a href="services.html">Design ops & coaching</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6>Contact</h6>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i><span>San Francisco, CA · Remote worldwide</span></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+14155550192">+1 415 555 0192</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a></li>
+            <li><i class="fa-solid fa-clock"></i><span>Mon–Fri · 9am–6pm PST</span></li>
+          </ul>
+          <button class="btn btn-outline-light btn-sm footer-theme-toggle" type="button" data-toggle-theme>
+            <i class="fa-solid fa-moon"></i>
+            <span>Dark mode</span>
+          </button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Alex Morgan. All rights reserved.</span>
+        <span>Crafting inclusive products with measurable impact.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/isotope.pkgd.min.js"></script>
+  <script src="assets/js/glightbox.min.js"></script>
+  <script src="assets/js/theme-switcher.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
+
+
